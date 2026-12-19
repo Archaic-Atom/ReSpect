@@ -4,7 +4,7 @@ Beyond Spatial Resampling: Local Spectral Enhancement for Training-Free Open-Voc
 
 ## News
 
-- The training and testing code will be released after paper acceptance.
+- Codes will be released after paper acceptance.
 
 
 ## Acknowledgement
