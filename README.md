@@ -4,6 +4,7 @@ Beyond Spatial Resampling: Local Spectral Enhancement for Training-Free Open-Voc
 
 ## News
 
+- The paper is under review on Pattern Recognition.
 - Codes will be released after paper acceptance.
 
 
